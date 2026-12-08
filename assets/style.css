@@ -24,3 +24,10 @@ body{background:#f8f7f2;color:#172d25;font-family:Arial,Helvetica,sans-serif}.ma
 @media(max-width:900px){.v16 .wrap{width:calc(100% - 40px)}.v16 .mast .nav{display:none}.v16 .mast .wrap{min-height:74px}.v16 .signature-hero .hero-grid{grid-template-columns:1fr}.v16 .signature-hero .hero-grid>div{padding:48px 24px}.v16 .signature-hero h1{font-size:clamp(40px,8vw,64px)}.v16 .signature-hero .editorial-photo{min-height:330px}.v16 .audience-grid{grid-template-columns:1fr}.v16 .audience-grid>div,.v16 .audience-grid>div+div{padding:28px 24px}.v16 .service-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.v16 .section{padding:55px 0}.v16 .page-intro-grid,.v16 .employer-intro .split{grid-template-columns:1fr;gap:28px}.v16 .pagehero{padding:45px 0}.v16 .pagehero .editorial-photo{min-height:260px}.v16 .pagehero h1{font-size:clamp(38px,7vw,56px)}.v16 .cta{padding:48px 0}.v16 .service-card{min-height:390px}}
 @media(max-width:520px){.v16 .service-cards{grid-template-columns:1fr}.v16 .service-card{min-height:0}.v16 .signature-hero .editorial-photo{min-height:260px}.v16 .audience-grid .editorial-photo{width:28%}.v16 .audience-grid h2,.v16 .audience-grid p{max-width:76%}.v16 .signature-hero .lede{font-size:17px}.v16 .section h2{font-size:36px}.v16 .brand{font-size:24px}.v16 .brand small{font-size:7px}.v16 .cta h2{font-size:38px}}
 @media(prefers-reduced-motion:reduce){.v16 *{transition:none!important;scroll-behavior:auto!important}}
+
+/* V17 — local artwork reliability */
+.v16 .editorial-photo{background-size:cover;background-position:center;}
+.v16 .photo-meeting{background-image:url('meeting-team.svg');}
+.v16 .photo-interview{background-image:url('interview-professional.svg');}
+.v16 .photo-coaching{background-image:url('coaching-session.svg');}
+.v16 .editorial-photo img{background:transparent;}

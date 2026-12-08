@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="t d">
+<title id="t">Executive meeting</title><desc id="d">Two experienced professionals in conversation at a table in a modern office.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#eff4ea"/><stop offset="55%" stop-color="#dce8d7"/><stop offset="100%" stop-color="#c4d7b7"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#f8fbf6"/><stop offset="100%" stop-color="#d9e6d5"/></linearGradient>
+  <linearGradient id="table" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b3229"/><stop offset="100%" stop-color="#244235"/></linearGradient>
+</defs>
+<rect width="1600" height="1200" fill="url(#bg)"/>
+<rect x="80" y="70" width="1440" height="560" rx="28" fill="url(#glass)" opacity="0.95"/>
+<path d="M95 155c170-120 372-95 545 55s302 175 505 56 290-92 375-34v398H80V220c5-17 8-39 15-65z" fill="#d0e39a" opacity="0.48"/>
+<rect x="0" y="920" width="1600" height="280" fill="#f6f4ef"/>
+<ellipse cx="805" cy="965" rx="630" ry="74" fill="#d7d5ce"/>
+<rect x="250" y="735" width="1100" height="210" rx="22" fill="url(#table)"/>
+<rect x="308" y="785" width="290" height="18" rx="9" fill="#314f42"/>
+<rect x="620" y="780" width="190" height="124" rx="10" fill="#ffffff" opacity="0.96"/>
+<rect x="648" y="808" width="134" height="10" rx="5" fill="#aac57c"/>
+<rect x="648" y="834" width="95" height="10" rx="5" fill="#d9dfd4"/>
+<rect x="648" y="860" width="112" height="10" rx="5" fill="#d9dfd4"/>
+<rect x="875" y="772" width="210" height="122" rx="14" fill="#10271f"/>
+<path d="M903 856h40v-32h42v32h44v-58h42v58h44" fill="none" stroke="#cde88f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 585c46 0 84 39 84 88v129H310V673c0-49 39-88 90-88z" fill="#223c32"/>
+<circle cx="400" cy="510" r="74" fill="#d7a480"/>
+<path d="M332 506c0-51 31-88 82-88 36 0 60 15 74 41 14 27 8 70-3 93-8-15-18-23-31-30-29-16-77-12-122 11z" fill="#5b4a3d"/>
+<path d="M361 618h86l40 66H329z" fill="#b07c55" opacity="0.9"/>
+<rect x="299" y="676" width="204" height="164" rx="34" fill="#ece8e0"/>
+<path d="M1195 575c52 0 94 43 94 96v126h-194V671c0-53 43-96 100-96z" fill="#3a5f49"/>
+<circle cx="1195" cy="498" r="75" fill="#f1c4a2"/>
+<path d="M1125 505c-2-36 8-70 33-91 21-19 50-28 77-24 27 4 52 20 65 43 13 25 11 60 4 80-27-26-69-41-179-8z" fill="#878f88"/>
+<path d="M1154 612h84l41 74h-166z" fill="#e0b291" opacity="0.88"/>
+<rect x="1084" y="675" width="220" height="166" rx="34" fill="#ffffff"/>
+<rect x="1135" y="705" width="116" height="118" rx="20" fill="#dbebba"/>
+<path d="M490 304h240" stroke="#89a575" stroke-width="20" stroke-linecap="round" opacity="0.75"/>
+<path d="M492 352h170" stroke="#b8c7b2" stroke-width="16" stroke-linecap="round" opacity="0.8"/>
+<path d="M845 284h330" stroke="#89a575" stroke-width="24" stroke-linecap="round" opacity="0.78"/>
+<path d="M845 338h228" stroke="#b8c7b2" stroke-width="16" stroke-linecap="round" opacity="0.82"/>
+</svg>
