@@ -1,2 +1,5 @@
-Earned Talent V10 — private website preview
-Open index.html locally. All images and styles are local. The site is not deployed. No real candidate data is collected; the network form is a demonstration. The contact link is provisional and points to the existing calendar for The Floor. Employer report data are fictional. Before launch: confirm services, career facts, legal and privacy readiness, assessment methodology, domain and booking configuration, and add appropriately licensed photographs. Do not use the preview as a live candidate database. The Floor has not been modified.
+Earned Talent V11 — analytics and SEO preparation
+GTM container: GTM-TZKKSV7X. GA4 destination: G-4P9PTKTTH5 (configure in GTM, not a second direct tag).
+Upload files at repository root, preserving assets/ and the existing CNAME file in GitHub.
+Before activating measurement: review privacy notice and consent requirements; disable enhanced form interactions and user-provided data collection. Use a Google tag with Initialization - All Pages in GTM; preview and publish after review. Optional custom event triggers: employer_interest_click, candidate_interest_click, consultation_booking_click. These represent clicks, not completed leads or registrations.
+All 19 HTML pages remain noindex,nofollow and robots.txt blocks crawling. Sitemap contains 18 public-intended URLs; do not submit until HTTPS works and indexing has been intentionally enabled. Network registration remains a non-submitting demo. Booking remains provisional. No visual redesign. The Floor is unchanged.
