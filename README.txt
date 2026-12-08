@@ -1,5 +1,5 @@
-Earned Talent V11 — analytics and SEO preparation
-GTM container: GTM-TZKKSV7X. GA4 destination: G-4P9PTKTTH5 (configure in GTM, not a second direct tag).
-Upload files at repository root, preserving assets/ and the existing CNAME file in GitHub.
-Before activating measurement: review privacy notice and consent requirements; disable enhanced form interactions and user-provided data collection. Use a Google tag with Initialization - All Pages in GTM; preview and publish after review. Optional custom event triggers: employer_interest_click, candidate_interest_click, consultation_booking_click. These represent clicks, not completed leads or registrations.
-All 19 HTML pages remain noindex,nofollow and robots.txt blocks crawling. Sitemap contains 18 public-intended URLs; do not submit until HTTPS works and indexing has been intentionally enabled. Network registration remains a non-submitting demo. Booking remains provisional. No visual redesign. The Floor is unchanged.
+Earned Talent V12 — company-led identity
+Upload at repository root, preserving assets/ and existing CNAME. IMPORTANT: explicitly delete assets/jeff.jpg from the existing GitHub repository; uploading a ZIP's extracted files does not delete old assets. Public Git history may retain earlier versions and the portrait; this update is not a guarantee of anonymity. The Floor remains unchanged; its public subdomain and GitHub account may identify the people involved. No ownership claims made.
+Company contact and booking are pending; no unverified email alias added.
+GTM: GTM-TZKKSV7X. GA4: G-4P9PTKTTH5 (configure in GTM, not a second direct tag). Review privacy and consent before publishing tags. Employer and candidate interest events remain; booking event dormant until a company calendar is connected.
+All 19 pages remain noindex,nofollow; robots.txt blocks crawling. Sitemap contains 18 intended URLs. Network intake is non-submitting. No visual redesign.
