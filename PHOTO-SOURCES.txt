@@ -1,0 +1,9 @@
+Illustrative stock photos; no endorsement or client/employee relationship implied.
+License: https://www.pexels.com/license/
+leadership: Vlada Karpovich — https://www.pexels.com/photo/business-partners-having-a-meeting-at-the-office-7433859/
+search: Edmond Dantès — https://www.pexels.com/photo/woman-interviewing-a-man-4343451/
+recruitment: Kampus Production — https://www.pexels.com/photo/women-and-a-man-on-wheelchair-having-a-meeting-6248975/
+succession: Vlada Karpovich — https://www.pexels.com/photo/photograph-of-adults-in-a-meeting-7434021/
+assessment: Edmond Dantès — https://www.pexels.com/photo/woman-in-a-job-interview-4344878/
+coaching: Pexels contributor — https://www.pexels.com/photo/a-man-and-a-woman-having-a-meeting-in-the-office-5862274/
+Photographs could not be downloaded in the authoring environment. The included Mac script downloads the originals resized for web use. The website also tries the Pexels CDN and gracefully removes unsuccessful panels.
