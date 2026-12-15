@@ -1,0 +1,28 @@
+
+.earned-home .eh-hero{color:#f7f8f0;background:radial-gradient(ellipse at 88% 10%,#294e3a 0%,transparent 63%),#10271f;padding:clamp(3.75rem,8vw,7rem) 0}
+.eh-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.85fr);align-items:center;gap:clamp(2.5rem,8vw,7rem)}
+.earned-home .eh-hero .eyebrow{color:#d0ea96}
+.eh-hero h1{font:normal clamp(3.2rem,7vw,6.8rem)/.98 var(--serif);letter-spacing:-.054em;margin:.2em 0 .26em;max-width:8ch}
+.eh-hero h1 em{color:#d0ea96}
+.eh-hero .lede{color:#e8efe7;max-width:34rem;font-size:clamp(1.1rem,1.9vw,1.3rem)}
+.eh-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.45rem;margin-top:1.8rem}
+.eh-hero .eh-actions .btn{background:#d0ea96;color:#10271f;margin:0}
+.eh-example{background:#f8f7f2;color:#172e25;padding:clamp(1.35rem,3vw,2.45rem);border-top:5px solid #d0ea96;box-shadow:0 15px 42px #091b1490}
+.earned-home .eh-example .eyebrow{color:#3b5744}
+.eh-example h2{font-size:clamp(1.6rem,2.7vw,2.4rem);margin:.35em 0 .45em}
+.eh-example dl{margin:.45rem 0;display:grid}
+.eh-example dl div{border-top:1px solid #c4cec0;padding:.65rem 0}
+.eh-example dt{font-weight:750;color:#203a2b}
+.eh-example dd{margin:0;color:#35483d}
+.eh-example figcaption{font-size:.88rem;color:#465b4a;margin-top:.5rem}
+.eh-band{border-bottom:1px solid #c4cec0;background:#e9efdf;padding:1rem 0}
+.eh-band .wrap{display:flex;gap:.5rem 2rem;justify-content:space-between;align-items:baseline;flex-wrap:wrap}
+.eh-band p{margin:0;font-weight:650}
+.eh-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.35rem;margin-top:1.7rem}
+.eh-cards article{border:1px solid #c4cec0;background:#fff;padding:clamp(1.35rem,3.6vw,2.65rem)}
+.eh-cards article h3{margin:.45rem 0;font-size:clamp(1.5rem,2.8vw,2.15rem)}
+.eh-cards article a,.eh-ramp a,.eh-next a{display:inline-block;margin-top:.9rem;font-weight:650}
+.eh-ramp{background:#e9efdf}
+.eh-next h2{font-size:clamp(1.55rem,2.7vw,2.4rem)}
+@media(max-width:800px){.eh-grid,.eh-cards{grid-template-columns:1fr}.eh-hero h1{max-width:10ch}.eh-example{max-width:40rem}}
+@media(max-width:480px){.earned-home .wrap{width:calc(100% - 36px)}.eh-actions{align-items:flex-start;flex-direction:column}}
