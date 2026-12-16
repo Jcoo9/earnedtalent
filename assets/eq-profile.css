@@ -1,0 +1,16 @@
+/* Responsive comparison: keep each label next to its example without horizontal scrolling. */
+.eq-behavior-list{margin-top:1.5rem;border-top:1px solid var(--line)}
+.eq-behavior-row{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,2.25fr);gap:1rem 1.5rem;padding:1.1rem 1rem;border-bottom:1px solid var(--line);min-width:0;background:#fff}
+.eq-behavior-row:nth-child(even){background:#f1f6f6}
+.eq-behavior-row h3{font-size:1.05rem;line-height:1.4;margin:0;letter-spacing:0}
+.eq-behavior-row dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem 1.5rem;margin:0}
+.eq-behavior-row dl>div{min-width:0}
+.eq-behavior-row dt{font-size:.78rem;line-height:1.4;font-weight:750;color:#0d6c60;margin:0 0 .25rem}
+.eq-behavior-row dd{margin:0;font-size:1rem;line-height:1.55;color:var(--text);overflow-wrap:break-word}
+.page-eq-profile .eq-paper .eq-pair>div{min-width:0}
+@media(max-width:700px){
+ .eq-behavior-row{grid-template-columns:1fr;gap:.65rem;padding:1rem}
+ .eq-behavior-row dl{grid-template-columns:1fr;gap:.75rem}
+ .eq-behavior-row h3{font-size:1.15rem}
+ .eq-behavior-row dt{font-size:.83rem}
+}
