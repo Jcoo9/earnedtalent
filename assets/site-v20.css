@@ -45,3 +45,30 @@
   .mast .brand small{font-size:.64rem;letter-spacing:0;max-width:140px}
   .mobile summary{padding-inline:.5rem;gap:.35rem}
 }
+
+/* A focused homepage: two buying paths, tangible evidence and clear next steps. */
+.page-index .signature-hero .hero-grid{min-height:480px}
+.page-index .signature-hero .hero-grid>div{padding-block:clamp(36px,4.5vw,64px)}
+.page-index .section{padding-block:clamp(2.5rem,4.5vw,4.25rem)}
+.home-scorecard-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(1.75rem,4vw,4rem);align-items:center}
+.home-scorecard-report{min-width:0;padding:clamp(1rem,3vw,1.75rem);border-top:4px solid var(--et-teal);box-shadow:0 10px 28px #0f2a3d12}
+.home-scorecard-report h3{margin:0 0 .35rem}
+.home-scorecard-report .eyebrow{margin-bottom:.5rem}
+.home-evidence{margin:1rem 0;font-size:.88rem;table-layout:fixed}
+.home-evidence th,.home-evidence td{padding:.7rem .55rem;overflow-wrap:anywhere}
+.home-evidence th:first-child{width:29%}
+.home-evidence td strong{display:block;color:var(--ink);font-size:.88rem}
+.home-evidence td span{display:block;margin-top:.25rem;color:var(--text)}
+.home-process-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.7rem;margin-top:1.75rem}
+.home-process-grid article{border-top:2px solid var(--et-teal);padding-top:1rem}
+.home-process-grid small{font-weight:750;color:#0d6c60}
+.home-process-grid h3{margin:.45rem 0 .65rem}
+.home-process-grid p{margin:0;color:var(--text)}
+.home-beyond{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.25rem 2rem;align-items:center;background:#f1f6f6;border:1px solid var(--line);padding:clamp(1.2rem,3vw,2rem);margin-top:2.25rem}
+.home-beyond p{margin:.5rem 0 0}
+.home-beyond-links{display:flex;flex-direction:column;gap:.5rem;font-size:.95rem;font-weight:650}
+.home-beyond-links a{display:block;padding:.35rem 0}
+.home-about-separator{padding:0 .5rem}
+.home-candidate-link{font-size:.95rem;margin-top:1.5rem}
+@media(max-width:900px){.page-index .signature-hero .hero-grid{min-height:0}.home-scorecard-grid{grid-template-columns:1fr}.home-process-grid{gap:1rem}}
+@media(max-width:560px){.home-process-grid,.home-beyond{grid-template-columns:1fr}.home-evidence{font-size:.76rem}.home-evidence th,.home-evidence td{padding:.5rem .25rem}.home-evidence td strong{font-size:.76rem}.home-scorecard-report{padding:.8rem}.home-about-separator{padding:0 .2rem}}
