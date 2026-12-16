@@ -23,3 +23,25 @@
 .signature-hero h1 em{color:#e1bc60}
 @media(max-width:560px){.brand img,.footer .brand img{width:38px;height:38px;max-width:38px}.hero-brand-art img{max-height:145px;width:145px}}
 @media(max-width:350px){.mast .brand img{width:32px;height:32px;max-width:32px}}
+
+/* Brand refinements: navy first, gold for prominent actions, teal as a restrained accent. */
+.hero-photo{background:linear-gradient(145deg,#1b4057,var(--et-navy) 74%)}
+.hero-brand-art{background:radial-gradient(ellipse at 60% 40%,#24465a 0%,transparent 75%)}
+.brand small,.mast .brand small{font-size:.68rem;letter-spacing:.035em;line-height:1.3;color:var(--text);font-weight:650}
+@media(max-width:900px){
+  .mobile summary{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:44px;min-width:44px;padding:0 .65rem;line-height:1.2;font-size:.85rem;font-weight:700;list-style:none;border:1px solid var(--line);border-radius:4px;color:var(--et-navy);background:#fff}
+  .mobile summary::-webkit-details-marker{display:none}
+  .mobile summary::marker{content:""}
+  .mobile summary::before{content:"";width:14px;height:12px;border-block:2px solid currentColor;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat;flex:none}
+  .mobile[open] summary{border-color:var(--et-navy);background:#e9f2f2}
+  .mobile nav{margin-top:6px;box-shadow:0 12px 24px #0f2a3d22;border-radius:4px}
+}
+@media(max-width:560px){
+  .mast .brand{min-width:0;column-gap:.45rem}
+  .mast .brand small{font-size:.68rem;max-width:180px;white-space:normal}
+  .mobile{flex:none}
+}
+@media(max-width:350px){
+  .mast .brand small{font-size:.64rem;letter-spacing:0;max-width:140px}
+  .mobile summary{padding-inline:.5rem;gap:.35rem}
+}

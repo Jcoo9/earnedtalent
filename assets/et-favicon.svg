@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Earned Talent">
+  <rect width="64" height="64" rx="4" fill="#0f2a3d"/>
+  <path fill="#fff" d="M7 12h20v7H14v6h11v7H14v8h13v7H7zM31 12h26v7H47v28h-7V19h-9z"/>
+  <path fill="#c9a24b" d="M14 51h36v4H14z"/>
+</svg>
